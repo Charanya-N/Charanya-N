@@ -34,6 +34,8 @@ Results-driven *Data Analyst & Power BI Developer* with *3+ years of enterprise 
 
 End-to-end 4-page interactive *Power BI* dashboard tracking regional revenue (₹15.91M), store-level target attainment across India, product channel mix, and promotional discount sensitivity using a custom JSON UI theme.
 
+![BrewBean Executive Overview](https://githubusercontent.com)
+
 ### 2. 📈 Superstore Sales & Profit Performance Dashboard (Tableau)
 👉 *Project Link:* https://github.com
 
