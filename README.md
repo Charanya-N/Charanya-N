@@ -28,11 +28,17 @@ Results-driven *Data Analyst & Power BI Developer* with *3+ years of enterprise 
 
 ## 🚀 Featured Portfolio Projects
 
-### 1. ☕ [BrewBean Coffee Co. — Executive Sales & Profitability Analytics](../BrewBean-Sales-Analytics-PowerBI) (Power BI)
+### 1. ☕ BrewBean Coffee Co. — Executive Sales & Profitability Analytics (Power BI)
+👉 *View Project:* https://github.com
+
 End-to-end 4-page interactive *Power BI* dashboard tracking regional revenue (₹15.91M), store-level target attainment across India, product channel mix, and promotional discount sensitivity using a custom JSON UI theme.
 
-### 2. 📈 [Superstore Sales & Profit Performance Dashboard](../superstore-sales-tableau-dashboard) (Tableau)
+### 2. 📈 Superstore Sales & Profit Performance Dashboard (Tableau)
+👉 *View Project:* https://github.com
+
 Interactive *Tableau* executive dashboard evaluating regional sales trends, category profitability, and customer segment performance.
 
-### 3. 📊 [Retail Sales Analysis Dashboard](../retail-sales-excel-dashboard) (Microsoft Excel)
+### 3. 📊 Retail Sales Analysis Dashboard (Microsoft Excel)
+👉 *View Project:* https://github.com
+
 Interactive *Microsoft Excel* analytics dashboard built using Pivot Tables, dynamic lookups, and KPI summaries to uncover retail revenue and product trends.
