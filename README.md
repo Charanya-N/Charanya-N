@@ -2,7 +2,6 @@
 
 ### 📊 Data Analyst | Power BI Developer | SQL | Python | Tableau | Advanced Excel
 
-🔗 *LinkedIn:* https://linkedin.com
 📧 *Email:* charanyas14@gmail.com
 
 Results-driven *Data Analyst & Power BI Developer* with *3+ years of enterprise experience at Accenture* specializing in data extraction, KPI tracking, operational reporting, and interactive dashboard development. Passionate about transforming raw operational, telephony, and retail datasets into executive-ready insights that drive efficiency and profitability.
@@ -29,19 +28,11 @@ Results-driven *Data Analyst & Power BI Developer* with *3+ years of enterprise 
 
 ## 🚀 Featured Portfolio Projects
 
-### 1. ☕ BrewBean Coffee Co. — Executive Sales & Profitability Analytics (Power BI)
-👉 *Project Link:* https://github.com
-
+### 1. ☕ [BrewBean Coffee Co. — Executive Sales & Profitability Analytics](../BrewBean-Sales-Analytics-PowerBI) (Power BI)
 End-to-end 4-page interactive *Power BI* dashboard tracking regional revenue (₹15.91M), store-level target attainment across India, product channel mix, and promotional discount sensitivity using a custom JSON UI theme.
 
-![BrewBean Executive Overview](https://githubusercontent.com)
-
-### 2. 📈 Superstore Sales & Profit Performance Dashboard (Tableau)
-👉 *Project Link:* https://github.com
-
+### 2. 📈 [Superstore Sales & Profit Performance Dashboard](../superstore-sales-tableau-dashboard) (Tableau)
 Interactive *Tableau* executive dashboard evaluating regional sales trends, category profitability, and customer segment performance.
 
-### 3. 📊 Retail Sales Analysis Dashboard (Microsoft Excel)
-👉 *Project Link:* https://github.com
-
+### 3. 📊 [Retail Sales Analysis Dashboard](../retail-sales-excel-dashboard) (Microsoft Excel)
 Interactive *Microsoft Excel* analytics dashboard built using Pivot Tables, dynamic lookups, and KPI summaries to uncover retail revenue and product trends.
