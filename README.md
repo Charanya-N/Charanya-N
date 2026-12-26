@@ -2,8 +2,8 @@
 
 ### 📊 Data Analyst | Power BI Developer | SQL | Python | Tableau | Advanced Excel
 
-[![LinkedIn](https://shields.io)](https://linkedin.com)
-[![Email](https://shields.io)](mailto:charanyas14@gmail.com)
+🔗 *LinkedIn:* https://linkedin.com
+📧 *Email:* charanyas14@gmail.com
 
 Results-driven *Data Analyst & Power BI Developer* with *3+ years of enterprise experience at Accenture* specializing in data extraction, KPI tracking, operational reporting, and interactive dashboard development. Passionate about transforming raw operational, telephony, and retail datasets into executive-ready insights that drive efficiency and profitability.
 
@@ -20,41 +20,26 @@ Results-driven *Data Analyst & Power BI Developer* with *3+ years of enterprise 
 ---
 
 ## 🛠️ Technical Skills
-
-### 📊 BI & Data Visualization
-![Power BI](https://shields.io)
-![Power Query](https://shields.io)
-![Tableau](https://shields.io)
-![Microsoft Excel](https://shields.io)
-
-### 🗄️ Databases & Querying
-![SQL](https://shields.io)
-
-### 🐍 Programming & Analytics
-![Python](https://shields.io)
-![Pandas](https://shields.io)
-
-### ☁️ Enterprise Data Sources & Platforms
-ServiceNow • Genesys Telephony Data • Microsoft Azure Portal • Azure AD (Entra ID) • Active Directory • Windows Event Viewer • ITIL Framework
-
----
-
-## 📚 Core Analytics Competencies
-- *Power BI & DAX:* Star-Schema Data Modeling, DAX Measures, Time Intelligence, Power Query (M), Synced Slicers, What-If Parameters, Custom Tooltips
-- *SQL:* Joins, Subqueries, CTEs, Aggregate Functions, Data Extraction & Validation
-- *Advanced Excel:* Pivot Tables, XLOOKUP / VLOOKUP, VBA Macros, Conditional Formatting, Trend Analysis, Data Standardization
-- *Python:* Pandas, Data Cleaning, Exploratory Data Analysis (EDA)
-- *Operational & Business Reporting:* KPI Tracking, Average Handle Time (AHT) Optimization, Shrinkage & Utilization Analytics, Root Cause Analysis (RCA)
+- *BI & Data Visualization:* Power BI • Power Query (M) • DAX • Tableau • Microsoft Excel (VBA, Pivot Tables, XLOOKUP)
+- *Databases & Querying:* SQL (Joins, Subqueries, CTEs, Window Functions, Aggregate Functions)
+- *Programming & Analytics:* Python • Pandas • NumPy • Exploratory Data Analysis (EDA)
+- *Enterprise Platforms:* ServiceNow • Genesys Telephony Data • Microsoft Azure Portal • Azure AD (Entra ID) • Active Directory • Windows Event Viewer • ITIL Framework
 
 ---
 
 ## 🚀 Featured Portfolio Projects
 
-### 1. ☕ [BrewBean Coffee Co. — Executive Sales & Profitability Analytics](https://github.com) Power BI
+### 1. ☕ BrewBean Coffee Co. — Executive Sales & Profitability Analytics (Power BI)
+👉 *Project Link:* https://github.com
+
 End-to-end 4-page interactive *Power BI* dashboard tracking regional revenue (₹15.91M), store-level target attainment across India, product channel mix, and promotional discount sensitivity using a custom JSON UI theme.
 
-### 2. 📈 [Superstore Sales & Profit Performance Dashboard](https://github.com) Tableau
+### 2. 📈 Superstore Sales & Profit Performance Dashboard (Tableau)
+👉 *Project Link:* https://github.com
+
 Interactive *Tableau* executive dashboard evaluating regional sales trends, category profitability, and customer segment performance.
 
-### 3. 📊 [Retail Sales Analysis Dashboard](https://github.com) Microsoft Excel
+### 3. 📊 Retail Sales Analysis Dashboard (Microsoft Excel)
+👉 *Project Link:* https://github.com
+
 Interactive *Microsoft Excel* analytics dashboard built using Pivot Tables, dynamic lookups, and KPI summaries to uncover retail revenue and product trends.
